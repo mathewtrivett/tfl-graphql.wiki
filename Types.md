@@ -21,11 +21,13 @@ type TflApiPresentationEntitiesAccidentStatsCasualty {
   severity: String
 }
 ```
-
+```graphql
 type TflApiPresentationEntitiesAccidentStatsVehicle {
   type: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesPlace {
   """
   A bag of additional key/value pairs with extra information about this place.
@@ -58,7 +60,8 @@ type TflApiPresentationEntitiesPlace {
   """The unique location of this resource."""
   url: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesAdditionalProperties {
   category: String
   key: String
@@ -66,19 +69,17 @@ type TflApiPresentationEntitiesAdditionalProperties {
   sourceSystemKey: String
   value: String
 }
+```
 
-"""
-The `JSON` scalar type represents JSON values as specified by [ECMA-404](http://www.ecma-international.org/publications/files/ECMA-ST/ECMA-404.pdf).
-"""
-scalar JSON @specifiedBy(url: "http://www.ecma-international.org/publications/files/ECMA-ST/ECMA-404.pdf")
-
+```graphql
 type TflApiPresentationEntitiesMode {
   isFarePaying: Boolean
   isScheduledService: Boolean
   isTflService: Boolean
   modeName: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesLine {
   created: String
   crowding: TflApiPresentationEntitiesCrowding
@@ -91,7 +92,8 @@ type TflApiPresentationEntitiesLine {
   routeSections: [TflApiPresentationEntitiesMatchedRoute]
   serviceTypes: [TflApiPresentationEntitiesLineServiceTypeInfo]
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesCrowding {
   """Busiest times at a station (static information)"""
   passengerFlows: [TflApiPresentationEntitiesPassengerFlow]
@@ -101,7 +103,8 @@ type TflApiPresentationEntitiesCrowding {
   """
   trainLoadings: [TflApiPresentationEntitiesTrainLoading]
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesPassengerFlow {
   """
   Time in 24hr format with 15 minute intervals e.g. 0500-0515, 0515-0530 etc.
@@ -111,7 +114,9 @@ type TflApiPresentationEntitiesPassengerFlow {
   """Count of passenger flow towards a platform"""
   value: Int
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesTrainLoading {
   """Direction in regards to Journey Planner i.e. inbound or outbound"""
   direction: String
@@ -141,7 +146,9 @@ type TflApiPresentationEntitiesTrainLoading {
   """
   value: Int
 }
+```
 
+```graphql
 """Represents a disruption to a route within the transport network."""
 type TflApiPresentationEntitiesDisruption {
   """Gets or sets the additionaInfo of this disruption."""
