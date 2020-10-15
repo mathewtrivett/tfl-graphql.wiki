@@ -184,7 +184,8 @@ type TflApiPresentationEntitiesDisruption {
   """Gets or sets the disruption type of this dispruption."""
   type: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesRouteSection {
   """The name of the Destination StopPoint"""
   destinationName: String
@@ -219,12 +220,15 @@ type TflApiPresentationEntitiesRouteSection {
   """The DateTime that the Service containing this Route is valid until."""
   validTo: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesRouteSectionNaptanEntrySequence {
   ordinal: Int
   stopPoint: TflApiPresentationEntitiesStopPoint
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesStopPoint {
   accessibilitySummary: String
 
@@ -283,18 +287,22 @@ type TflApiPresentationEntitiesStopPoint {
   """The unique location of this resource."""
   url: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesLineGroup {
   lineIdentifier: [String]
   naptanIdReference: String
   stationAtcoCode: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesLineModeGroup {
   lineIdentifier: [String]
   modeName: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesIdentifier {
   crowding: TflApiPresentationEntitiesCrowding
   fullName: String
@@ -305,7 +313,8 @@ type TflApiPresentationEntitiesIdentifier {
   type: String
   uri: String
 }
-
+```
+```graphql
 enum RouteType {
   UNKNOWN
   ALL
@@ -316,7 +325,8 @@ enum RouteType {
   CENTRAL_LONDON_GRID
   STREETSPACE_ROUTE
 }
-
+```
+```graphql
 enum Status {
   UNKNOWN
   ALL
@@ -326,7 +336,8 @@ enum Status {
   PLANNED___SUBJECT_TO_FEASIBILITY_AND_CONSULTATION_
   NOT_OPEN
 }
-
+```
+```graphql
 enum Category {
   UNDEFINED
   REALTIME
@@ -336,7 +347,8 @@ enum Category {
   CROWDING
   STATUSALERT
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesLineStatus {
   created: String
 
@@ -350,7 +362,9 @@ type TflApiPresentationEntitiesLineStatus {
   statusSeverityDescription: String
   validityPeriods: [TflApiPresentationEntitiesValidityPeriod]
 }
+```
 
+```graphql
 """Represents a period for which a planned works is valid."""
 type TflApiPresentationEntitiesValidityPeriod {
   """Gets or sets the start date."""
@@ -362,7 +376,8 @@ type TflApiPresentationEntitiesValidityPeriod {
   """Gets or sets the end date."""
   toDate: String
 }
-
+```
+```graphql
 """Description of a Route used in Route search results."""
 type TflApiPresentationEntitiesMatchedRoute {
   """The Id (NaPTAN code) or the Destination StopPoint"""
@@ -397,12 +412,14 @@ type TflApiPresentationEntitiesMatchedRoute {
   """The DateTime that the Service containing this Route is valid until."""
   validTo: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesLineServiceTypeInfo {
   name: String
   uri: String
 }
-
+```
+```graphql
 """DTO to capture the prediction details"""
 type TflApiPresentationEntitiesPrediction {
   """Bearing (between 0 to 359)"""
@@ -471,7 +488,8 @@ type TflApiPresentationEntitiesPrediction {
   """
   vehicleId: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesPredictionTiming {
   countdownServerAdjustment: String
   insert: String
@@ -480,24 +498,28 @@ type TflApiPresentationEntitiesPredictionTiming {
   sent: String
   source: String
 }
-
+```
+```graphql
 enum Direction {
   INBOUND
   OUTBOUND
   ALL
 }
-
+```
+```graphql
 enum ServiceTypes2ListItem {
   REGULAR
   NIGHT
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesStatusSeverity {
   description: String
   modeName: String
   severityLevel: Int
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesTimetableResponse {
   direction: String
   disambiguation: TflApiPresentationEntitiesTimetablesDisambiguation
@@ -509,16 +531,19 @@ type TflApiPresentationEntitiesTimetableResponse {
   stops: [TflApiPresentationEntitiesMatchedStop]
   timetable: TflApiPresentationEntitiesTimetable
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesTimetablesDisambiguation {
   disambiguationOptions: [TflApiPresentationEntitiesTimetablesDisambiguationOption]
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesTimetablesDisambiguationOption {
   description: String
   uri: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesMatchedStop {
   accessibilitySummary: String
   direction: String
@@ -542,16 +567,19 @@ type TflApiPresentationEntitiesMatchedStop {
   zone: String
 }
 
+```graphql
 type TflApiPresentationEntitiesTimetable {
   departureStopId: String
   routes: [TflApiPresentationEntitiesTimetableRoute]
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesTimetableRoute {
   schedules: [TflApiPresentationEntitiesSchedule]
   stationIntervals: [TflApiPresentationEntitiesStationInterval]
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesSchedule {
   firstJourney: TflApiPresentationEntitiesKnownJourney
   knownJourneys: [TflApiPresentationEntitiesKnownJourney]
@@ -559,52 +587,61 @@ type TflApiPresentationEntitiesSchedule {
   name: String
   periods: [TflApiPresentationEntitiesPeriod]
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesKnownJourney {
   hour: String
   intervalId: Int
   minute: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesPeriod {
   frequency: TflApiPresentationEntitiesServiceFrequency
   fromTime: TflApiPresentationEntitiesTwentyFourHourClockTime
   toTime: TflApiPresentationEntitiesTwentyFourHourClockTime
   type: Type
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesServiceFrequency {
   highestFrequency: Float
   lowestFrequency: Float
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesTwentyFourHourClockTime {
   hour: String
   minute: String
 }
-
+```
+```graphql
 enum Type {
   NORMAL
   FREQUENCYHOURS
   FREQUENCYMINUTES
   UNKNOWN
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesStationInterval {
   id: String
   intervals: [TflApiPresentationEntitiesInterval]
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesInterval {
   stopId: String
   timeToArrival: Float
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesActiveServiceType {
   mode: String
   serviceType: String
 }
-
+```
+```graphql
 """Bike point occupancy"""
 type TflApiPresentationEntitiesBikePointOccupancy {
   """Total bike counts"""
@@ -622,7 +659,8 @@ type TflApiPresentationEntitiesBikePointOccupancy {
   """Total docks available"""
   totalDocks: Int
 }
-
+```
+```graphql
 """"""
 type TflApiPresentationEntitiesChargeConnectorOccupancy {
   """"""
@@ -634,12 +672,14 @@ type TflApiPresentationEntitiesChargeConnectorOccupancy {
   """"""
   status: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesPlaceCategory {
   availableKeys: [String]
   category: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesRoadCorridor {
   """
   The Bounds of the Corridor, given by the south-east followed by the north-west co-ordinate
@@ -688,7 +728,8 @@ type TflApiPresentationEntitiesRoadCorridor {
   """URL to retrieve this Corridor."""
   url: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesRoadDisruption {
   """Describes the nature of disruption e.g. Traffic Incidents, Works"""
   category: String
@@ -811,7 +852,7 @@ type TflApiPresentationEntitiesRoadDisruption {
   """URL to retrieve this road disruption"""
   url: String
 }
-
+```
 type SystemDataSpatialDbGeography {
   geography: SystemDataSpatialDbGeographyWellKnownValue
 }
