@@ -853,21 +853,25 @@ type TflApiPresentationEntitiesRoadDisruption {
   url: String
 }
 ```
+```graphql
 type SystemDataSpatialDbGeography {
   geography: SystemDataSpatialDbGeographyWellKnownValue
 }
-
+```
+```graphql
 type SystemDataSpatialDbGeographyWellKnownValue {
   coordinateSystemId: Int
   wellKnownBinary: String
   wellKnownText: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesRoadDisruptionSchedule {
   endTime: String
   startTime: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesRoadDisruptionImpactArea {
   endDate: String
   endTime: String
@@ -877,7 +881,8 @@ type TflApiPresentationEntitiesRoadDisruptionImpactArea {
   startDate: String
   startTime: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesRoadDisruptionLine {
   endDate: String
   endTime: String
@@ -888,7 +893,8 @@ type TflApiPresentationEntitiesRoadDisruptionLine {
   startDate: String
   startTime: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesRoadProject {
   boroughsBenefited: [String]
   constructionEndDate: String
@@ -908,7 +914,8 @@ type TflApiPresentationEntitiesRoadProject {
   projectSummaryPageUrl: String
   schemeName: String
 }
-
+```
+```graphql
 enum Phase {
   UNSCOPED
   CONCEPT
@@ -917,7 +924,8 @@ enum Phase {
   CONSTRUCTION
   COMPLETE
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesStreet {
   """
   Type of road closure. Some example values:
@@ -959,7 +967,8 @@ type TflApiPresentationEntitiesStreet {
   """
   sourceSystemKey: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesStreetSegment {
   """
   geoJSON formatted LineString containing two latitude/longitude (WGS84) pairs that identify the start and end points of the street segment.
@@ -981,7 +990,8 @@ type TflApiPresentationEntitiesStreetSegment {
   """
   toid: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesSearchResponse {
   from: Int
   matches: [TflApiPresentationEntitiesSearchMatch]
@@ -992,7 +1002,8 @@ type TflApiPresentationEntitiesSearchResponse {
   query: String
   total: Int
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesSearchMatch {
   id: String
   lat: Float
@@ -1000,7 +1011,8 @@ type TflApiPresentationEntitiesSearchMatch {
   name: String
   url: String
 }
-
+```
+```graphql
 """DTO to capture the prediction details"""
 type TflApiPresentationEntitiesArrivalDeparture {
   """Reason for cancellation or delay"""
@@ -1043,14 +1055,16 @@ type TflApiPresentationEntitiesArrivalDeparture {
   stationName: String
   timing: TflApiPresentationEntitiesPredictionTiming
 }
-
+```
+```graphql
 enum DepartureStatus {
   ONTIME
   DELAYED
   CANCELLED
   NOTSTOPPINGATSTATION
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesDisruptedPoint {
   additionalInformation: String
   appearance: String
@@ -1063,7 +1077,8 @@ type TflApiPresentationEntitiesDisruptedPoint {
   toDate: String
   type: String
 }
-
+```
+```graphql
 """A paged response containing StopPoints"""
 type TflApiPresentationEntitiesStopPointsResponse {
   """The centre latitude/longitude of this list of StopPoints"""
@@ -1083,12 +1098,14 @@ type TflApiPresentationEntitiesStopPointsResponse {
   """The total number of StopPoints available across all pages"""
   total: Int
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesStopPointCategory {
   availableKeys: [String]
   category: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesStopPointRouteSection {
   destinationName: String
   direction: String
@@ -1103,31 +1120,36 @@ type TflApiPresentationEntitiesStopPointRouteSection {
   validTo: String
   vehicleDestinationText: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesLineServiceType {
   lineName: String
   lineSpecificServiceTypes: [TflApiPresentationEntitiesLineSpecificServiceType]
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesLineSpecificServiceType {
   serviceType: TflApiPresentationEntitiesLineServiceTypeInfo
   stopServesServiceType: Boolean
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesCarParkOccupancy {
   bays: [TflApiPresentationEntitiesBay]
   carParkDetailsUrl: String
   id: String
   name: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesBay {
   bayCount: Int
   bayType: String
   free: Int
   occupied: Int
 }
-
+```
+```graphql
 """A DTO representing a list of possible journeys."""
 type TflApiPresentationEntitiesJourneyPlannerItineraryResult {
   cycleHireDockingStationData: TflApiPresentationEntitiesJourneyPlannerJourneyPlannerCycleHireDockingStationData
@@ -1138,7 +1160,9 @@ type TflApiPresentationEntitiesJourneyPlannerItineraryResult {
   searchCriteria: TflApiPresentationEntitiesJourneyPlannerSearchCriteria
   stopMessages: [String]
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerJourneyPlannerCycleHireDockingStationData {
   destinationId: String
   destinationNumberOfBikes: Int
@@ -1147,14 +1171,17 @@ type TflApiPresentationEntitiesJourneyPlannerJourneyPlannerCycleHireDockingStati
   originNumberOfBikes: Int
   originNumberOfEmptySlots: Int
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerJourneyVector {
   from: String
   to: String
   uri: String
   via: String
 }
-
+```
+```graphql
 """Object that represents an end to end journey (see schematic)."""
 type TflApiPresentationEntitiesJourneyPlannerJourney {
   arrivalDateTime: String
@@ -1163,18 +1190,21 @@ type TflApiPresentationEntitiesJourneyPlannerJourney {
   legs: [TflApiPresentationEntitiesJourneyPlannerLeg]
   startDateTime: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerJourneyFare {
   caveats: [TflApiPresentationEntitiesJourneyPlannerFareCaveat]
   fares: [TflApiPresentationEntitiesJourneyPlannerFare]
   totalCost: Int
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerFareCaveat {
   text: String
   type: String
 }
-
+```
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerFare {
   chargeLevel: String
   chargeProfileName: String
@@ -1186,12 +1216,16 @@ type TflApiPresentationEntitiesJourneyPlannerFare {
   peak: Int
   taps: [TflApiPresentationEntitiesJourneyPlannerFareTap]
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerFareTap {
   atcoCode: String
   tapDetails: TflApiPresentationEntitiesJourneyPlannerFareTapDetails
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerFareTapDetails {
   busRouteId: String
   hostDeviceType: String
@@ -1200,7 +1234,9 @@ type TflApiPresentationEntitiesJourneyPlannerFareTapDetails {
   tapTimestamp: String
   validationType: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerLeg {
   """
   Represents a point located at a latitude and longitude using the WGS84 co-ordinate system.
@@ -1226,7 +1262,8 @@ type TflApiPresentationEntitiesJourneyPlannerLeg {
   routeOptions: [TflApiPresentationEntitiesJourneyPlannerRouteOption]
   speed: String
 }
-
+```
+```graphql
 """
 Represents a point located at a latitude and longitude using the WGS84 co-ordinate system.
 """
@@ -1237,13 +1274,17 @@ type TflApiPresentationEntitiesPoint {
   """WGS84 longitude of the location."""
   lon: Float
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesInstruction {
   detailed: String
   steps: [TflApiPresentationEntitiesInstructionStep]
   summary: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesInstructionStep {
   cumulativeDistance: Int
   cumulativeTravelTime: Int
@@ -1259,12 +1300,16 @@ type TflApiPresentationEntitiesInstructionStep {
   trackType: TrackType
   turnDirection: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesPathAttribute {
   name: String
   value: String
 }
+```
 
+```graphql
 enum SkyDirectionDescription {
   NORTH
   NORTHEAST
@@ -1275,7 +1320,9 @@ enum SkyDirectionDescription {
   WEST
   NORTHWEST
 }
+```
 
+```graphql
 enum TrackType {
   CYCLESUPERHIGHWAY
   CANALTOWPATH
@@ -1286,20 +1333,26 @@ enum TrackType {
   PUSHBIKE
   QUIETWAY
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerObstacle {
   incline: String
   position: String
   stopId: Int
   type: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerPath {
   elevation: [TflApiCommonJourneyPlannerJpElevation]
   lineString: String
   stopPoints: [TflApiPresentationEntitiesIdentifier]
 }
+```
 
+```graphql
 type TflApiCommonJourneyPlannerJpElevation {
   distance: Int
   endLat: Float
@@ -1309,14 +1362,18 @@ type TflApiCommonJourneyPlannerJpElevation {
   startLat: Float
   startLon: Float
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerPlannedWork {
   createdDateTime: String
   description: String
   id: String
   lastUpdateDateTime: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerRouteOption {
   directions: [String]
 
@@ -1329,32 +1386,42 @@ type TflApiPresentationEntitiesJourneyPlannerRouteOption {
   """
   name: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerSearchCriteria {
   dateTime: String
   dateTimeType: DateTimeType
   timeAdjustments: TflApiPresentationEntitiesJourneyPlannerTimeAdjustments
 }
+```
 
+```graphql
 enum DateTimeType {
   ARRIVING
   DEPARTING
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerTimeAdjustments {
   earlier: TflApiPresentationEntitiesJourneyPlannerTimeAdjustment
   earliest: TflApiPresentationEntitiesJourneyPlannerTimeAdjustment
   later: TflApiPresentationEntitiesJourneyPlannerTimeAdjustment
   latest: TflApiPresentationEntitiesJourneyPlannerTimeAdjustment
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesJourneyPlannerTimeAdjustment {
   date: String
   time: String
   timeIs: String
   uri: String
 }
+```
 
+```graphql
 enum AccessibilityPreferenceListItem {
   NOREQUIREMENTS
   NOSOLIDSTAIRS
@@ -1363,13 +1430,17 @@ enum AccessibilityPreferenceListItem {
   STEPFREETOVEHICLE
   STEPFREETOPLATFORM
 }
+```
 
+```graphql
 enum BikeProficiencyListItem {
   EASY
   MODERATE
   FAST
 }
+```
 
+```graphql
 enum CyclePreference {
   NONE
   LEAVEATSTATION
@@ -1377,29 +1448,39 @@ enum CyclePreference {
   ALLTHEWAY
   CYCLEHIRE
 }
+```
 
+```graphql
 enum JourneyPreference {
   LEASTINTERCHANGE
   LEASTTIME
   LEASTWALKING
 }
+```
 
+```graphql
 enum TimeIs {
   ARRIVING
   DEPARTING
 }
+```
 
+```graphql
 enum WalkingSpeed {
   SLOW
   AVERAGE
   FAST
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesRouteSearchResponse {
   input: String
   searchMatches: [TflApiPresentationEntitiesRouteSearchMatch]
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesRouteSearchMatch {
   id: String
   lat: Float
@@ -1413,7 +1494,9 @@ type TflApiPresentationEntitiesRouteSearchMatch {
   name: String
   url: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesLineRouteSection {
   destination: String
   direction: String
@@ -1423,11 +1506,15 @@ type TflApiPresentationEntitiesLineRouteSection {
   toStation: String
   vehicleDestinationText: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesMatchedRouteSections {
   id: Int
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesRouteSequence {
   direction: String
   isOutboundOnly: Boolean
@@ -1439,13 +1526,17 @@ type TflApiPresentationEntitiesRouteSequence {
   stations: [TflApiPresentationEntitiesMatchedStop]
   stopPointSequences: [TflApiPresentationEntitiesStopPointSequence]
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesOrderedRoute {
   name: String
   naptanIds: [String]
   serviceType: String
 }
+```
 
+```graphql
 type TflApiPresentationEntitiesStopPointSequence {
   """The id of this branch."""
   branchId: Int
@@ -1467,12 +1558,15 @@ type TflApiPresentationEntitiesStopPointSequence {
   serviceType: ServiceType
   stopPoint: [TflApiPresentationEntitiesMatchedStop]
 }
+```
 
+```graphql
 enum ServiceType {
   REGULAR
   NIGHT
 }
-
+```
+```graphql
 """"""
 type TflApiPresentationEntitiesVehicleMatch {
   colour: String
@@ -1483,15 +1577,20 @@ type TflApiPresentationEntitiesVehicleMatch {
   vrm: String
 }
 
+```
+```graphql
 enum Compliance {
   NOTAVAILABLE
   NOTCOMPLIANT
   COMPLIANT
   EXEMPT
 }
+```
 
+```graphql
 enum Direction2 {
   AVERAGE
   FROM
   TO
 }
+```
